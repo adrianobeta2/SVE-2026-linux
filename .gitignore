@@ -1,0 +1,11 @@
+venv/
+HailoConverter/.git/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+*.pt
+*.onnx
+*.engine
+.vscode/

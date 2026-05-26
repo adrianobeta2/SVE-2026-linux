@@ -1,0 +1,10 @@
+Coloque aqui o arquivo icon.ico (256x256 px).
+
+Você pode converter o favicon existente em .ico usando:
+  https://convertio.co  ou  ImageMagick:
+  magick convert ../static/favicon-512x512.png -resize 256x256 icon.ico
+
+O icon.ico é usado:
+  - Na janela do app
+  - Na bandeja do sistema (system tray)
+  - No instalador Windows (.exe gerado pelo electron-builder)

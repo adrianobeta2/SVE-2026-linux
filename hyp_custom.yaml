@@ -1,0 +1,19 @@
+# Otimizações para CPU only
+lr0: 0.01
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+
+# Augmentation agressiva (compensa 100-500 imagens)
+hsv_h: 0.015       # variação de matiz
+hsv_s: 0.7         # saturação
+hsv_v: 0.4         # brilho
+degrees: 15.0      # rotação (importante para cabo diagonal)
+translate: 0.1
+scale: 0.5
+shear: 5.0
+flipud: 0.3
+fliplr: 0.5
+mosaic: 1.0        # mosaico 4 imagens — essencial para dataset pequeno
+copy_paste: 0.3    # copia objetos entre imagens
+mixup: 0.1
